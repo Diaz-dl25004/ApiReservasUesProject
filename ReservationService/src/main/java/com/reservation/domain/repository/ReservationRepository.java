@@ -21,5 +21,8 @@ public interface ReservationRepository {
     /** Permite impedir borrar un cliente que tiene reservas. */
     boolean existsByCustomerId(Long customerId);
 
+    /** Permite impedir borrar una mesa que tiene reservas. */
+    boolean existsByTableId(Long tableId);
+
     void deleteById(Long id);
 }
