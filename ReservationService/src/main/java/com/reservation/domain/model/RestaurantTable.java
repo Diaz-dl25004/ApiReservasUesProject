@@ -28,6 +28,11 @@ public class RestaurantTable {
         return partySize <= capacity;
     }
 
+    public void update(int number, int capacity) {
+        this.number = number;
+        this.capacity = capacity;
+    }
+
     public Long getId() { return id; }
     public int getNumber() { return number; }
     public int getCapacity() { return capacity; }

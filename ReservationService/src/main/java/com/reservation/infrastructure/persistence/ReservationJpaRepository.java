@@ -13,4 +13,6 @@ public interface ReservationJpaRepository extends JpaRepository<Reservation, Lon
     boolean existsByRestaurantTable_IdAndDateAndShiftAndIdNot(Long tableId, LocalDate date, Shift shift, Long id);
 
     boolean existsByCustomer_Id(Long customerId);
+
+    boolean existsByRestaurantTable_Id(Long tableId);
 }

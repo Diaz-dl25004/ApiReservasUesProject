@@ -46,6 +46,11 @@ public class ReservationRepositoryAdapter implements ReservationRepository {
     }
 
     @Override
+    public boolean existsByTableId(Long tableId) {
+        return jpa.existsByRestaurantTable_Id(tableId);
+    }
+
+    @Override
     public void deleteById(Long id) {
         jpa.deleteById(id);
     }
